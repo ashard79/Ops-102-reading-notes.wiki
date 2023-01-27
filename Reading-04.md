@@ -1,4 +1,4 @@
-#Installing Ubuntu Linux
+## Installing Ubuntu Linux
 
 1. What is Ubuntu?
 Ubuntu is a desktop Linux Operating System which was released sometime in 2004.
