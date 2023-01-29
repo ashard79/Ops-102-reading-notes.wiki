@@ -25,9 +25,10 @@ They sold a home network kit which was a 5-port with two lan cards.
 
 5. When did Linksys preview their first consumer router?
 
-***
-
 In November 1999 at an computer industry conference called COMDEX.
+
+
+***
 
 6. Who suggested to name it a “router”?
 
