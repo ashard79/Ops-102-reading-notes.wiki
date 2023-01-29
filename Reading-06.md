@@ -1,4 +1,4 @@
-##SOHO Networking
+### SOHO Networking
 1. What makes the Linksys WRT54GL famous? 
 
 Its famous due to its long lasting name recognition, reliability and ability to open the firmware to unlock more advanced capabilities. 
