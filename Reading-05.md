@@ -7,4 +7,6 @@ Each of these tasks required its own program or command: one to change directori
 
 3. What are relative and absolute paths? What is special about starting with a ~ (tilde) or a ‘/’ character in the path? An Absolute Path is going to a specific of a file or directory from the root directory. A relative path is related to the current directory. Starting with a '/' character will indicate for a absolute path as '~' will start from the home directory.    
 
-4. Explain what Linux is, using anything except English![image](https://user-images.githubusercontent.com/123435285/215343427-af7ddc31-7f3c-4355-af89-30b984d2e43e.png)
+4. Explain what Linux is, using anything except English!
+[image](https://user-images.githubusercontent.com/123435285/215343427-af7ddc31-7f3c-4355-af89-30b984d2e43e.png)
+vs![image](https://user-images.githubusercontent.com/123435285/215343645-a08c3b3e-ef5f-4563-bff5-6556d481bad7.png)
