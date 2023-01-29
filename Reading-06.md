@@ -1,11 +1,15 @@
 ##SOHO Networking
-1. What makes the Linksys WRT54GL famous? Its famous due to its long lasting name recognition, reliability and ability to open the firmware to unlock more advanced capabilities. 
+1. What makes the Linksys WRT54GL famous? 
+Its famous due to its long lasting name recognition, reliability and ability to open the firmware to unlock more advanced capabilities. 
 
-2. Given it’s age, why do people continue to buy the Linksys WRT54GL? This product has had excellent reviews since it was released. 
+2. Given it’s age, why do people continue to buy the Linksys WRT54GL? 
+This product has had excellent reviews since it was released in 2005.
 
 3. What does the “WRT54GL” stand for in the name?
+"WRT" is for wireless router. The "L" stands for Linux. The "G" stands the wifi 802.11g. The "54" is for the mbps.
 
 4. What did Linksys sell before routers?
+
 
 5. When did Linksys preview their first consumer router?
 
