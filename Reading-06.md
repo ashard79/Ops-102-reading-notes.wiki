@@ -1,7 +1,7 @@
 ##SOHO Networking
-1. What makes the Linksys WRT54GL famous? 
+1. What makes the Linksys WRT54GL famous? Its famous due to its long lasting name recognition, reliability and ability to open the firmware to unlock more advanced capabilities. 
 
-2. Given it’s age, why do people continue to buy the Linksys WRT54GL?
+2. Given it’s age, why do people continue to buy the Linksys WRT54GL? This product has had excellent reviews since it was released. 
 
 3. What does the “WRT54GL” stand for in the name?
 
