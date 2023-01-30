@@ -13,7 +13,7 @@
 
 3. How does the SSH protocol work?
 
-  the SSH client contacts the SSH server, then the SSH server sends back a public key, server and client negotiate parameters and channel, then client sends user login info. 
+  The SSH client contacts the SSH server, then the SSH server sends back a public key, server and client negotiate parameters and channel, then client sends user login info. 
 
 ***
 
